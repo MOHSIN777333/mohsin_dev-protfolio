@@ -1,5 +1,4 @@
 // All editable content lives here. Replace placeholder values before publishing.
-
 export const site = {
   firstName: "Mohsin",
   lastName: "Ali",
@@ -49,7 +48,7 @@ export const projects = [
   title: "Beauty Salon Website",
     description:"A website for a beauty salon to present its services and brand online.",
     tags: ["Web Design", "Responsive"],
-    image: "/public/projects/beauty-salon.png",
+    image: "/projects/beauty-salon.png",
     demoUrl: "https://maheensbaeuty.vercel.app/",
     githubUrl: "https://github.com/MOHSIN777333",
   },
@@ -58,7 +57,7 @@ export const projects = [
     description:
       "A website for a restaurant to present its food and business online.",
     tags: ["Web Design", "Responsive"],
-    image: "/public/projects/restaurant.png",
+    image: "/projects/restaurant.png",
     demoUrl: "https://grill-town-restaurant.ai.studio/",
     githubUrl: "https://github.com/MOHSIN777333",
   },
@@ -67,7 +66,7 @@ export const projects = [
     description:
       "A website for a jewellery store to present its products and brand online.",
     tags: ["Web Design", "Responsive"],
-    image: "/public/projects/jewellery.png",
+    image: "/projects/jewellery.png",
     demoUrl: "https://jewelleryonlineshop.netlify.app/",
     githubUrl: "https://github.com/MOHSIN777333",
   },
@@ -76,7 +75,7 @@ export const projects = [
     description:
       "A website for a food business to present its menu and services online.",
     tags: ["Web Design", "Responsive"],
-    image: "/public/projects/zaiqa-food.png",
+    image: "/projects/zaiqa-food.png",
     demoUrl: "https://mohsin777333.github.io/zaiqa_food_website/index.html",
     githubUrl: "https://github.com/MOHSIN777333",
   },
@@ -85,7 +84,7 @@ export const projects = [
     description:
       "A website for a real estate agent to present properties and services.",
     tags: ["Web Design", "Responsive"],
-    image: "/public/projects/real-estate.png",
+    image: "/projects/real-estate.png",
     demoUrl: "https://real-estate-website-five-beta.vercel.app/",
     githubUrl: "https://github.com/MOHSIN777333",
   },
@@ -94,7 +93,7 @@ export const projects = [
     description:
       "A website to showcase my portfolio and professional work.",
     tags: ["Web Design", "Responsive"],
-    image: "/public/projects/protfolio.png",
+    image: "/projects/protfolio.png",
     demoUrl: "https://tanstack-portfolio.vercel.app/",
     githubUrl: "https://github.com/MOHSIN777333",
   },
