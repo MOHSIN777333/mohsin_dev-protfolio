@@ -13,7 +13,7 @@ export const site = {
   cvUrl: "", // TODO: add a path such as /cv.pdf once the file is in /public
   socials: [
     { label: "GitHub", href: "https://github.com/MOHSIN777333" },
-    { label: "LinkedIn", href: "www.linkedin.com/in/mohsin-react-developer" }, // TODO
+    { label: "LinkedIn", href: "/www.linkedin.com/in/mohsin-react-developer" }, // TODO
     // { label: "X / Twitter", href: "" }, // TODO
   ],
 };
@@ -44,30 +44,58 @@ export const skills = {
   Backend: ["Node.js", "Express", "MongoDB", "PostgreSQL", "GraphQL"],
   Tools: ["Git & GitHub", "Docker", "Figma", "VS Code"],
 };
-
 export const projects = [
-  {
-    title: "SaaS Landing Page",
-    description:
-      "A marketing site for a software product, built with React and Tailwind and backed by Supabase.",
-    tags: ["React", "Tailwind CSS", "Supabase"],
-    demoUrl: "",
-    githubUrl: "",
+  { 
+  title: "Beauty Salon Website",
+    description:"A website for a beauty salon to present its services and brand online.",
+    tags: ["Web Design", "Responsive"],
+    image: "/public/projects/beauty-salon.png",
+    demoUrl: "https://maheensbaeuty.vercel.app/",
+    githubUrl: "https://github.com/MOHSIN777333",
   },
   {
-    title: "Orbit Analytics Dashboard",
+    title: "Restaurant Website",
     description:
-      "An interactive analytics dashboard with data visualisation and filtering.",
-    tags: ["TypeScript", "D3.js", "Next.js"],
-    demoUrl: "",
-    githubUrl: "",
+      "A website for a restaurant to present its food and business online.",
+    tags: ["Web Design", "Responsive"],
+    image: "/public/projects/restaurant.png",
+    demoUrl: "https://grill-town-restaurant.ai.studio/",
+    githubUrl: "https://github.com/MOHSIN777333",
   },
   {
-    title: "E-commerce Platform",
+    title: "Jewellery Website",
     description:
-      "A full storefront with user authentication and payment processing.",
-    tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "",
-    githubUrl: "",
+      "A website for a jewellery store to present its products and brand online.",
+    tags: ["Web Design", "Responsive"],
+    image: "/public/projects/jewellery.png",
+    demoUrl: "https://jewelleryonlineshop.netlify.app/",
+    githubUrl: "https://github.com/MOHSIN777333",
+  },
+  {
+    title: "Zaiqa Food",
+    description:
+      "A website for a food business to present its menu and services online.",
+    tags: ["Web Design", "Responsive"],
+    image: "/public/projects/zaiqa-food.png",
+    demoUrl: "https://mohsin777333.github.io/zaiqa_food_website/index.html",
+    githubUrl: "https://github.com/MOHSIN777333",
+  },
+  {
+    title: "Real Estate Agent Website",
+    description:
+      "A website for a real estate agent to present properties and services.",
+    tags: ["Web Design", "Responsive"],
+    image: "/public/projects/real-estate.png",
+    demoUrl: "https://real-estate-website-five-beta.vercel.app/",
+    githubUrl: "https://github.com/MOHSIN777333",
+  },
+  {
+    title: "Protfolio Website",
+    description:
+      "A website to showcase my portfolio and professional work.",
+    tags: ["Web Design", "Responsive"],
+    image: "/public/projects/protfolio.png",
+    demoUrl: "https://tanstack-portfolio.vercel.app/",
+    githubUrl: "https://github.com/MOHSIN777333",
   },
 ];
