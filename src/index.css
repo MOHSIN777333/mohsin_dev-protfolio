@@ -1,0 +1,197 @@
+
+@import "tailwindcss";
+
+/* ================================
+   DESIGN TOKENS
+================================ */
+
+@theme {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+
+  --font-display: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ================================
+   LIGHT THEME
+================================ */
+
+:root {
+  --paper: #f2efe7;
+  --surface: #e8e4d8;
+  --ink: #121212;
+  --muted: #69655d;
+  --line: rgb(18 18 18 / 14%);
+  --accent: #ff4a1c;
+  --accent-ink: #ffffff;
+
+  color-scheme: light;
+}
+
+/* ================================
+   DARK THEME
+================================ */
+
+:root[data-theme="dark"] {
+  --paper: #0c0c0b;
+  --surface: #161614;
+  --ink: #efebe2;
+  --muted: #9a968c;
+  --line: rgb(239 235 226 / 14%);
+  --accent: #ff6a3d;
+  --accent-ink: #0c0c0b;
+
+  color-scheme: dark;
+}
+
+/* ================================
+   BASE STYLES
+================================ */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+/* ================================
+   COMPONENT STYLES
+================================ */
+
+@layer components {
+
+  /* Shared button styles */
+  .btn,
+  .btn-primary,
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2
+      rounded-full px-6 py-3
+      text-sm font-medium
+      transition-[transform,background-color,color,border-color]
+      duration-300 ease-out-expo
+      active:scale-[0.97];
+  }
+
+  /* Primary Button */
+  .btn-primary {
+    @apply bg-ink text-paper
+      hover:bg-accent hover:text-accent-ink;
+  }
+
+  /* Ghost Button */
+  .btn-ghost {
+    @apply border border-line text-ink
+      hover:border-ink;
+  }
+
+  /* Eyebrow */
+  .eyebrow {
+    @apply font-mono text-xs uppercase tracking-[0.18em] text-muted;
+  }
+
+  /* Section Title */
+  .section-title {
+    @apply font-display text-5xl leading-[0.95] tracking-tight
+      md:text-7xl;
+  }
+
+  /* Underline Link */
+  .link-underline {
+    @apply relative inline-block py-1
+      after:absolute after:inset-x-0 after:bottom-0
+      after:h-px after:origin-left after:scale-x-0
+      after:bg-current after:transition-transform
+      after:duration-500 after:ease-out-expo
+      hover:after:scale-x-100;
+  }
+
+  /* Chip */
+  .chip {
+    @apply rounded-full border border-line
+      px-3 py-1
+      font-mono text-xs text-muted
+      transition-colors duration-300
+      hover:border-accent hover:text-accent;
+  }
+}
+
+/* ================================
+   SCROLL REVEAL ANIMATION
+================================ */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+
+  transition:
+    opacity 0.9s var(--ease-out-expo) var(--d, 0ms),
+    transform 0.9s var(--ease-out-expo) var(--d, 0ms);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ================================
+   MARQUEE ANIMATION
+================================ */
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 38s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* ================================
+   REDUCED MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}
