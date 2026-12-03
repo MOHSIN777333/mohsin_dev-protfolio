@@ -45,6 +45,14 @@ export const skills = {
 };
 export const projects = [
   { 
+  title: "social media website",
+    description:"A social media website where users can connect, share content, and interact with each other.",
+    tags: ["Web Design", "Responsive"],
+    image: "/projects/social-media.png",
+    demoUrl: "https://instauserchoice.vercel.app/",
+    githubUrl: "https://github.com/MOHSIN777333",
+  },
+  { 
   title: "Beauty Salon Website",
     description:"A website for a beauty salon to present its services and brand online.",
     tags: ["Web Design", "Responsive"],
